@@ -278,7 +278,7 @@ importers:
         version: 2.0.1(@solidjs/web@2.0.3(solid-js@2.0.6))(solid-js@2.0.6)
       '@solidjs/start':
         specifier: ^2.0.0
-        version: 2.2.5(@solidjs/router@2.0.1(@solidjs/web@2.0.3(solid-js@2.0.6))(solid-js@2.0.6))(solid-js@2.0.6)(supports-color@10.2.2)(vite@8.4.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
+        version: 2.2.7(@solidjs/router@2.0.1(@solidjs/web@2.0.3(solid-js@2.0.6))(solid-js@2.0.6))(solid-js@2.0.6)(supports-color@10.2.2)(vite@8.4.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
       solid-js:
         specifier: ^2.0.0
         version: 2.0.6
@@ -3179,8 +3179,8 @@ packages:
     resolution: {integrity: sha512-AY8ZIcCPLAuS0MBX0QhDUtZmrah6rvfqIoUYoepDhugQG2IcCJ/qLpmwl+6uilF9K6Rn4ZT1OMqtq1ucgqJ2Dg==}
     engines: {node: '>=22.12.0'}
 
-  '@solidjs/start@2.2.5':
-    resolution: {integrity: sha512-mkodJlIMY/IluvliHA2j/N1jK3OoDwl/2XDo4UVYKpsAE4aRIEWdG1urhNL7TR7oThgHbnNSkpCcVibFkeMLWQ==}
+  '@solidjs/start@2.2.7':
+    resolution: {integrity: sha512-DbfjIaSm2FA/WE59ldhhQ95BN0QBl/dHL4gWUoP99UaAZzVf18+Tu64Aqt2knBtF2JNWmCSW3upa7gOb/4g4ZQ==}
     engines: {node: '>=24'}
     peerDependencies:
       '@solidjs/router': '>=0.16.0 <2.0.0-0'
@@ -9727,7 +9727,7 @@ snapshots:
 
   '@solidjs/signals@2.0.6': {}
 
-  '@solidjs/start@2.2.5(@solidjs/router@2.0.1(@solidjs/web@2.0.3(solid-js@2.0.6))(solid-js@2.0.6))(solid-js@2.0.6)(supports-color@10.2.2)(vite@8.4.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))':
+  '@solidjs/start@2.2.7(@solidjs/router@2.0.1(@solidjs/web@2.0.3(solid-js@2.0.6))(solid-js@2.0.6))(solid-js@2.0.6)(supports-color@10.2.2)(vite@8.4.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))':
     dependencies:
       '@babel/core': 7.29.7(supports-color@10.2.2)
       '@babel/traverse': 7.29.8(supports-color@10.2.2)
